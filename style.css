@@ -1,0 +1,445 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+}
+
+.container{
+    width: 80%;
+    margin-inline: auto;
+}
+
+@media (max-widht: 992px){
+    .container{
+        width: 90%;
+    }
+}
+
+/* Navbar */
+.navbar{
+    padding: 30px 0;
+}
+
+.navbar-box{
+    display: flex;
+    justify-content: center;
+}
+
+.navbar-box .menu{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.navbar-box .menu li {
+    list-style-type: none;
+}
+
+.navbar-box .menu li a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* Navbar */
+
+/* Hero */ 
+.hero{
+    margin-block: 70px;
+   
+}
+
+.hero-box{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero-box img{
+    width: 300px;
+}
+
+.hero-box h1{
+    text-align: center;
+    font-weight: 500;
+    font-size: 60px;
+    line-height: 1.3;
+}
+
+.hero-box h1 span{
+    font-weight: bold; 
+    color: rgb(91, 106, 122);
+} 
+
+@media (max-width: 768px){
+    .hero-box h1 {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 475px){
+    .hero-box h1 {
+        font-size: 40px;
+    }
+}
+/* Hero */ 
+
+header svg{
+    margin-bottom: -10px;
+}
+
+/* About Me */
+.aboutme{
+    background-color: #dee3f0;
+    padding-block: 50px;
+    color: black;
+}
+
+.aboutme .container > h1{
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 40px;
+}
+
+.aboutme-box .box:nth-child(1){
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 150px;
+    align-items: center;
+    gap: 50px;
+}
+
+.aboutme-box .box:nth-child(1) img {
+    width: 300px;
+    padding: 5px 5px 20 5px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid white;
+    border-radius: 10px;
+    margin-inline: auto;
+}
+
+.aboutme-box .box.box:nth-child(1) p {
+    line-height: 2; 
+    text-align: justify; 
+    margin-bottom: 30px; 
+}
+
+.aboutme-box .box.box:nth-child(1) p span{
+    font-weight: bold;
+}
+
+.aboutme-box .box:nth-child(1) a {
+    border: 1px solid navy;
+    padding: 10px 10px;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.aboutme-box .box:nth-child(1) a:hover {
+    background-color: white;
+    color: darkslategray;
+    font-weight: bold;
+}
+
+@media (max-widht: 992px){
+    .aboutme-box .box.box:nth-child(1) {
+        grid-template-columns: 1fr;
+    }
+
+    .aboutme-box .box.box:nth-child(1) div {
+        text-align: center;
+    }
+}
+    
+/* About Me */
+
+/* ===== EXPERIENCE SECTION ===== */
+.experience{
+    padding: 80px 0;
+    background: #ededee
+
+}
+
+/* Judul utama */
+.experience h1{
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.experience .subtitle{
+    text-align: center;
+    color: #777;
+    margin-bottom: 40px;
+    font-size: 14px;
+}
+
+/* Sub judul */
+.experience h2{
+    margin: 40px 0 20px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/* Grid */ 
+.experience-box{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Card */
+.experience-box .card{
+    background: white;
+    padding: 9px;
+    border-radius: 10px; 
+    border: 1px solid #e6eaf0; 
+    transition: all 0.3s ease;
+}
+
+/* Hover elegan */
+.experience-box .card:hover{
+    transform: translateY(-6px); 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* Judul card */
+.card-content h3{
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+/* Tahun */
+.card-content .date{
+    font-size: 12px;
+    color: #8892a0;
+    margin-bottom: 10px;
+}
+
+/* Deskripsi */
+.card-content p{
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* ===== GAMBAR PROJECT ===== */
+.card-img{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.card-img img{
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+/* Hover gambar */ 
+.card-img img:hover{ 
+    transform: scale(1.04); 
+}
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px){
+    .experience-box{
+        grid-template-columns: 1fr;
+        animation: fadeInUp 0.8s ease-out;
+    }
+
+    .card-img{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== SKILLS ===== */
+.skills{
+    padding: 80px 0;
+    background: #ededee 
+}
+
+/* Judul */
+.skills h1{
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 38px;
+}
+
+/* Subtitle */ 
+.skills .subtitle{ 
+    text-align: center; 
+    color: #777; 
+    margin-bottom: 40px; 
+    font-size: 14px;
+}
+
+/* Wrapper */ 
+.skills-wrapper{
+    display: flex; 
+    justify-content: center; 
+    gap: 25px; 
+    flex-wrap: wrap;
+}
+
+/* Card */ 
+.skills .card{ 
+    background: #ffffff; 
+    padding: 22px; 
+    border-radius: 10px; 
+    width: 280px; 
+    border: 1px solid #e6eaf0; 
+    transition: 0.3s ease; 
+}
+
+/* Hover */ 
+.skills .card:hover{ 
+    transform: translateY(-6px); 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06); 
+}
+
+/* Judul card */ 
+.skills .card h3{ 
+    margin-bottom: 18px; 
+    font-size: 18px; 
+    color: rgb(91, 106, 122); 
+}
+
+/* List */ 
+.skills-list{ 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 10px; 
+    justify-content: center; 
+}
+
+/* Bubble */ 
+.skill{ 
+    background: #f1f3f7; 
+    padding: 7px 14px; 
+    border-radius: 20px; 
+    font-size: 13px; 
+    border: 1px solid #e0e4ec; 
+    transition: 0.3s; 
+}
+
+/* Hover bubble */ 
+.skill:hover{ 
+    background: rgb(91, 106, 122); 
+    color: white; 
+}
+
+/* Responsive */ 
+@media (max-width: 768px){ 
+    .skills-wrapper{ 
+        flex-direction: column; 
+        align-items: center; 
+    } 
+}
+
+/* ===== CONTACT ===== */ 
+.contact{ 
+    padding: 100px 0; 
+    background: #ffffff; 
+    text-align: center; 
+}
+
+/* Judul */ 
+.contact h1{ 
+    font-size: 36px; 
+    margin-bottom: 10px;
+}
+
+/* Subtitle */ 
+.contact .subtitle{ 
+    color: #777; 
+    margin-bottom: 40px; 
+    font-size: 14px;
+}
+
+/* Card utama */ 
+.contact-card{ 
+    max-width: 400px; 
+    margin: auto; 
+    padding: 30px; 
+    background: #f9fafc; 
+    border-radius: 12px; 
+    border: 1px solid #e6eaf0; 
+    transition: 0.3s;
+}
+
+/* Hover */ 
+.contact-card:hover{ 
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05); 
+}
+
+/* Text */ 
+.contact-card p{ 
+    margin-bottom: 20px; 
+    font-size: 14px; 
+    color: #444; 
+}
+
+/* Link */ 
+.contact-card a{ 
+    text-decoration: none; 
+    color: rgb(91, 106, 122); 
+    font-weight: 500; 
+}
+
+/* Hover link */ 
+.contact-card a:hover{ 
+    text-decoration: underline; 
+}
+
+/* bar scroll*/ html{ 
+    scroll-behavior: smooth; 
+}
+
+/* === HORIZONTAL SCROLL KHUSUS PROJECT === */ 
+.horizontal-scroll { 
+    display: flex; 
+    overflow-x: auto; 
+    gap: 20px; 
+    padding-bottom: 10px; 
+    scroll-snap-type: x mandatory; 
+    -ms-overflow-style: none; /* IE & Edge lama */ 
+    scrollbar-width: none; /* Firefox */ 
+}
+
+.horizontal-scroll .card { 
+    min-width: 320px; 
+    flex: 0 0 auto; 
+    scroll-snap-align: start; 
+}
+
+/* Hide scrollbar Chrome */ 
+.horizontal-scroll::-webkit-scrollbar { 
+    display: none; 
+}
+
+.contact-card{
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+    border: 1px solid #eaeef3;
+}
+
+/*wave bawah*/
+.contact {
+    position: relative;
+    padding-bottom: 0; /* penting biar ga ada space */
+}
+/* Experience */
